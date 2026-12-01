@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Code editor
+.vscode/
+.idea/
+
+# Vercel local files
+.vercel/
